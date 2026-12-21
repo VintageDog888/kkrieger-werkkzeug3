@@ -11,7 +11,7 @@ The entire game uses only 97,280 [bytes](https://en.wikipedia.org/wiki/Byte) of 
 The game music and sounds are produced by a multifunctional synthesizer called V2, which is fed a continuous stream of [MIDI](https://en.wikipedia.org/wiki/MIDI) data. The synthesizer then produces the music in real time.
 
 .werkkzeug3 is the tool used to create .kkrieger.
-
+editedddddddddddddddddddddddddddddddddddddddddddd
 ```
   kkrunchy/             - Executable compression tool for Windows.
   ktg/                  - OpenKTG texture generation tool.
